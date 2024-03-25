@@ -9,5 +9,6 @@ This E2E test framework uses the Page Object Model ([POM](https://playwright.dev
 
 #### POM Guidelines
 1. Write locators for finding web weblements for reusability and make the test code clean.
+2. Do not write getter functions for locators because they clutter up classes.
 2. Do not write complex logics functions for application business logics.
 3. Externalize strings in functions at the class level or to a outside constants file.
