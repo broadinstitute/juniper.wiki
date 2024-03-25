@@ -2,7 +2,7 @@ Integration E2E tests are located in the `e2e-tests/` directory. These tests use
 
 ### POM
 
-This E2E test framework uses the Page Object Model ([POM](https://playwright.dev/docs/pom)) for easy maintainance and reduces code duplication. Each web page of an application is represented as a class file.
+This E2E test framework uses the [Page Object Model](https://playwright.dev/docs/pom) for easy maintainance and reduces code duplication. Each web page of an application is represented as a class file.
 
 ### Designs
 
