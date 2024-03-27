@@ -24,3 +24,6 @@ A widget class is a reusable class which represents a common page control. Examp
 3. textbox.ts
 4. radiogroup.ts
 5. question.ts
+
+### Writing guidelines for tests
+1. Use `await test.step` to group relevant steps to make tests and logs easy to read and understand.
