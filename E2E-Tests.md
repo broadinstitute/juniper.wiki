@@ -6,14 +6,15 @@ This E2E test framework uses the [Page Object Model](https://playwright.dev/docs
 
 ### Organization
 
-#### Constants
+#### Text strings and constants
 1. Externalized strings to resource files for reuse, fast editing and localization.
 
-#### Writing guidelines for POM classes
-1. Write locators for finding web elements for reusability and make the test code clean.
-2. Do not write getter functions for web element locators because they clutter up classes.
-2. Do not write complex logics functions for application business logics.
-3. Externalize strings in functions at the class level or to a outside constants file.
+#### Writing guidelines for POM class
+1. Create common reusable functions in an abstract base class to eliminate duplicated code.
+1. Write web element locators for keeping tests clean.
+2. **No** getter functions for web element locators because they clutter up file.
+2. **No** complex logics functions for application business logics.
+3. **No** long xpath/css selectors because they are brittle.
 
 ##### UI components
 1. navbar.ts
