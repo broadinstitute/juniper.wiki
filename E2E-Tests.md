@@ -1,8 +1,8 @@
 Integration E2E tests are located in the `e2e-tests/` directory. These tests use [Playwright](https://playwright.dev/) to interact with UI in a desktop or mobile web browser.
 
-### POM
+### Fluent POM
 
-This E2E test framework uses the [Page Object Model](https://playwright.dev/docs/pom) for easy maintainance and reduces code duplication. Each web page of an application is represented as a class file.
+This E2E test framework uses the [Page Object Model](https://playwright.dev/docs/pom) for easy maintainance and reduces code duplication. Each web page of an application is represented as a class file. The fluent pattern allows functions chaining to make code more readable.
 
 #### Text strings and constants
 1. Externalized strings to resource files for reuse, fast editing and localization.
@@ -16,7 +16,8 @@ This E2E test framework uses the [Page Object Model](https://playwright.dev/docs
 
 ### Libraries and Utils
 
-##### Custom widgets
+#### Custom widgets
+
 A widget class is a reusable class which represents a common page control. Examples of widgets are
 1. navbar.ts
 2. footer.ts
