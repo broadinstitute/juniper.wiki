@@ -35,7 +35,7 @@ A widget class is a reusable class which represents a common page control. Examp
 ### Writing guidelines for tests
 
 #### ** Common set up
-1. Use [fixture](https://playwright.dev/docs/test-fixtures) to set up common actions such as log-in or opening a study landing page, efficiently reduces test file lines.
+1. Use [fixture](https://playwright.dev/docs/test-fixtures) to set up common actions such as log-in or opening a study landing page.
 
 #### ** Do
 1. Use `await test.step` to group relevant steps to make tests and logs easy to read and understand.
