@@ -6,6 +6,7 @@ This E2E test framework uses the [Page Object Model](https://playwright.dev/docs
 
 #### Text strings and constants
 1. Externalized strings to resource files for reuse, fast editing and localization.
+2. Find web element by placeholder value (`page.getByPlaceholder('name@email.com')`) is not going to work for internalization. 
 
 #### Writing guidelines for POM class
 1. Create common reusable functions in an abstract base class to eliminate duplicated code.
