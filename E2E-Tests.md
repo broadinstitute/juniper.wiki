@@ -20,15 +20,23 @@ A widget class is a reusable class which represents a common page control. Examp
 1. Externalize strings to resource files for reuse, fast editing and localization.
 
 ### Writing guidelines for POM class
+
+#### Do
 1. Create common reusable functions in an abstract base class to eliminate duplicated code.
 2. Write web element locators for keeping tests clean.
-3. **No** getter functions for web element locators because they clutter up file.
-4. **No** complex logics functions for application business logics.
-5. **No** long xpath/css selectors because they are brittle.
+
+#### Don't
+1. **No** getter functions for web element locators because they clutter up file.
+2. **No** complex logics functions for application business logics.
+3. **No** long xpath/css selectors because they are brittle.
 
 
 ### Writing guidelines for tests
+
+#### Do
 1. Use `await test.step` to group relevant steps to make tests and logs easy to read and understand.
 2. Use `expect` (`import { expect } from '@playwright/test'`) to assert each step is working expectely. Ensures error is detected right as it occur.
-3. **No** xpath/css selectors
-4.  
+
+#### Don't
+1. **No** xpath/css selectors
+2.  
