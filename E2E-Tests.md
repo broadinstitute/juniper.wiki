@@ -27,6 +27,6 @@ A widget class is a reusable class which represents a common page control. Examp
 
 ### Writing guidelines for tests
 1. Use `await test.step` to group relevant steps to make tests and logs easy to read and understand.
-2. Use `expect` from playwright (`import { expect } from '@playwright/test'`) in steps to assert each step is working expectely.
+2. Use `expect` (`import { expect } from '@playwright/test'`) to assert each step is working expectely. Ensures error is detected right as it occur.
 2. **No** xpath/css selectors
 3.  
