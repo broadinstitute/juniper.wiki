@@ -34,6 +34,9 @@ A widget class is a reusable class which represents a common page control. Examp
 
 ### Writing guidelines for tests
 
+#### ** Common set up
+1. Use [fixture](https://playwright.dev/docs/test-fixtures) to set up common actions such as log-in or opening a study landing page, efficiently reduces test file lines.
+
 #### ** Do
 1. Use `await test.step` to group relevant steps to make tests and logs easy to read and understand.
 2. Use `expect` (`import { expect } from '@playwright/test'`) to assert each step is working expectely. Ensures error is detected right as it occur.
@@ -42,3 +45,7 @@ A widget class is a reusable class which represents a common page control. Examp
 #### ** Don't
 1. **No** xpath/css selectors
 2.  
+
+### ** Environment variables
+1. Use `*.env.*` to set or override default environment variables
+2. Use `global.setup.ts` to set common environment variables
